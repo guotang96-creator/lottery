@@ -1,29 +1,29 @@
 {
   "539": {
-    "ema": 26,
-    "mean": 24,
-    "gap": 10,
-    "cooc": 4,
-    "anom": 14,
-    "vol": 14,
-    "pat": 7
+    "ema": 21,
+    "mean": 18,
+    "gap": 8,
+    "cooc": 3,
+    "anom": 15,
+    "vol": 16,
+    "pat": 19
   },
   "lotto": {
-    "ema": 22,
-    "mean": 5,
-    "gap": 13,
-    "cooc": 17,
-    "anom": 9,
-    "vol": 14,
-    "pat": 20
+    "ema": 10,
+    "mean": 12,
+    "gap": 14,
+    "cooc": 25,
+    "anom": 14,
+    "vol": 19,
+    "pat": 6
   },
   "weili": {
-    "ema": 19,
-    "mean": 33,
-    "gap": 1,
-    "cooc": 15,
+    "ema": 13,
+    "mean": 28,
+    "gap": 11,
+    "cooc": 30,
     "anom": 3,
-    "vol": 21,
-    "pat": 8
+    "vol": 13,
+    "pat": 3
   }
 }
