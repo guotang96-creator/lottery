@@ -1,29 +1,11 @@
 {
-  "539": {
-    "ema": 11,
-    "mean": 28,
-    "gap": 6,
-    "cooc": 8,
-    "anom": 10,
-    "vol": 3,
-    "pat": 34
-  },
   "lotto": {
-    "ema": 12,
-    "mean": 12,
-    "gap": 11,
-    "cooc": 21,
-    "anom": 15,
+    "ema": 19,
+    "mean": 20,
+    "gap": 9,
+    "cooc": 24,
+    "anom": 2,
     "vol": 1,
-    "pat": 27
-  },
-  "weili": {
-    "ema": 9,
-    "mean": 10,
-    "gap": 1,
-    "cooc": 23,
-    "anom": 23,
-    "vol": 12,
-    "pat": 21
+    "pat": 25
   }
 }
